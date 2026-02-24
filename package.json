@@ -1,0 +1,14 @@
+{
+  "name": "puppeteer-invoice-pdf",
+  "version": "1.0.0",
+  "description": "Génération de facture PDF avec Puppeteer",
+  "main": "puppeteer.js",
+  "scripts": {
+    "install:no-download": "set PUPPETEER_SKIP_DOWNLOAD=true && npm install",
+    "generate": "node puppeteer.js",
+    "test": "node puppeteer.js"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  }
+}

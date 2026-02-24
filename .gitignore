@@ -1,0 +1,32 @@
+# Dépendances
+node_modules/
+
+# Fichiers générés (PDF, logos extraits)
+*.pdf
+invoice-logo.png
+invoice-logo.svg
+
+# Logs
+*.log
+npm-debug.log*
+debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / éditeur
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Variables d'environnement (clés API, etc.)
+.env
+.env.local
+.env.*.local
+
+# Cache Puppeteer (Chromium téléchargé)
+.local-chromium/
